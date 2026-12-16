@@ -1,0 +1,20 @@
+{
+  "name": "courseportal-backend",
+  "version": "1.0.0",
+  "description": "CoursePortal product API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch --watch-path=./index.js --watch-path=./app.js --watch-path=./config --watch-path=./controllers --watch-path=./middleware --watch-path=./models --watch-path=./routes index.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.24.7",
+    "multer": "^2.0.2"
+  }
+}
